@@ -11,7 +11,7 @@ function App() {
       description: "Me gusta el Frontend",
     },
     {
-      name: "Jhonatan Acevedo",
+      name: "Genaro Garcia",
       rol: "Estudiante",
       image: "https://i.pravatar.cc/100",
       description: "Me gusta el Backend",
